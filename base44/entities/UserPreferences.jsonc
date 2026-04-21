@@ -1,0 +1,38 @@
+{
+  "name": "UserPreferences",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user these preferences belong to"
+    },
+    "theme": {
+      "type": "string",
+      "enum": [
+        "light",
+        "dark"
+      ],
+      "default": "light",
+      "description": "App theme preference"
+    },
+    "board_background": {
+      "type": "string",
+      "enum": [
+        "green",
+        "white",
+        "whiteboard",
+        "brownboard",
+        "custom"
+      ],
+      "default": "green",
+      "description": "Bulletin board background type"
+    },
+    "custom_background_url": {
+      "type": "string",
+      "description": "URL of custom background image"
+    }
+  },
+  "required": [
+    "user_email"
+  ]
+}

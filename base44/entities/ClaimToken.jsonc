@@ -1,0 +1,45 @@
+{
+  "name": "ClaimToken",
+  "type": "object",
+  "properties": {
+    "post_id": {
+      "type": "string",
+      "description": "ID of the post being claimed"
+    },
+    "code": {
+      "type": "string",
+      "description": "6-digit verification code"
+    },
+    "expiry": {
+      "type": "string",
+      "description": "ISO expiry timestamp"
+    },
+    "contact": {
+      "type": "string",
+      "description": "Normalized contact used for verification (email or phone from the listing)"
+    },
+    "claimant_email": {
+      "type": "string",
+      "description": "Email of the logged-in user who is claiming the listing"
+    },
+    "claimant_user_id": {
+      "type": "string",
+      "description": "User ID of the logged-in user who is claiming the listing"
+    },
+    "resend_count": {
+      "type": "integer",
+      "default": 0
+    },
+    "attempt_count": {
+      "type": "integer",
+      "default": 0,
+      "description": "Number of failed verify attempts"
+    }
+  },
+  "required": [
+    "post_id",
+    "code",
+    "expiry",
+    "contact"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "name": "Post",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Title of the post"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "service",
+        "hiring",
+        "event",
+        "business",
+        "restaurant",
+        "cafe",
+        "bar",
+        "lounge",
+        "roommate",
+        "rental",
+        "for_sale",
+        "real_estate",
+        "community",
+        "banking",
+        "travel",
+        "tax_service",
+        "document_prep",
+        "market",
+        "venue",
+        "decor_catering",
+        "charitable",
+        "other"
+      ],
+      "description": "Primary category of the post"
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "service",
+          "hiring",
+          "event",
+          "business",
+          "restaurant",
+          "cafe",
+          "bar",
+          "lounge",
+          "roommate",
+          "rental",
+          "for_sale",
+          "real_estate",
+          "community",
+          "banking",
+          "travel",
+          "tax_service",
+          "document_prep",
+          "market",
+          "venue",
+          "decor_catering",
+          "charitable",
+          "other"
+        ]
+      },
+      "description": "Up to 3 category labels for the post"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "URL of uploaded flyer or image"
+    },
+    "place_id": {
+      "type": "string",
+      "description": "Google Place ID for fetching business photos"
+    },
+    "contact_name": {
+      "type": "string"
+    },
+    "contact_phone": {
+      "type": "string"
+    },
+    "contact_email": {
+      "type": "string"
+    },
+    "website_url": {
+      "type": "string"
+    },
+    "instagram_url": {
+      "type": "string"
+    },
+    "facebook_url": {
+      "type": "string"
+    },
+    "tiktok_url": {
+      "type": "string"
+    },
+    "youtube_url": {
+      "type": "string"
+    },
+    "street_address": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string"
+    },
+    "zip_code": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string",
+      "description": "Legacy location field"
+    },
+    "lat": {
+      "type": "number",
+      "description": "Latitude for geo filtering"
+    },
+    "lng": {
+      "type": "number",
+      "description": "Longitude for geo filtering"
+    },
+    "event_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "template_type": {
+      "type": "string",
+      "enum": [
+        "custom_image",
+        "event_template",
+        "business_card_template",
+        "roommate_template",
+        "rental_template",
+        "general_template"
+      ]
+    },
+    "pin_color": {
+      "type": "string"
+    },
+    "star_count": {
+      "type": "integer",
+      "default": 0
+    },
+    "hidden": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the post is hidden by the owner"
+    },
+    "repost_date": {
+      "type": "string",
+      "description": "ISO date of the last repost"
+    },
+    "owner_email": {
+      "type": "string",
+      "description": "Email of the post owner"
+    },
+    "posted_by": {
+      "type": "string",
+      "enum": [
+        "admin",
+        "user"
+      ],
+      "default": "user",
+      "description": "Whether this post was created by an admin on behalf of a business"
+    },
+    "is_claimed": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether a business owner has claimed this post"
+    },
+    "owner_user_id": {
+      "type": "string",
+      "description": "User ID of the verified business owner"
+    }
+  },
+  "required": [
+    "title",
+    "category"
+  ]
+}
